@@ -1,0 +1,40 @@
+Library: IEEE Xplore
+Date searched: 20 to 30 Oct 2026
+Results: 76,788
+String:
+("human-in-the-loop" OR "human feedback" OR "human-AI collaboration" OR "human oversight" OR "human review") AND ("generative AI" OR "large language model" OR LLM OR "AI agent" OR ChatGPT) AND ("changing requirements" OR "requirements change" OR "requirements volatility" OR "evolving requirements" OR "requirements engineering" OR "change impact analysis") AND (Agile OR Scrum OR "agile software development")  (field codes not recorded)
+
+------------------------------------------------------------
+
+Library: ACM Digital Library
+Date searched: 20 to 30 Oct 2026
+Results: 406
+String:
+("human-in-the-loop" OR "human feedback" OR "human-AI collaboration" OR "human oversight" OR "human review") AND ("generative AI" OR "large language model" OR LLM OR "AI agent" OR ChatGPT) AND ("changing requirements" OR "requirements change" OR "requirements volatility" OR "evolving requirements" OR "requirements engineering" OR "change impact analysis") AND (Agile OR Scrum OR "agile software development")  (field codes not recorded)
+
+------------------------------------------------------------
+
+Library: Google Scholar
+Date searched: 20 to 30 Oct 2026
+Results: 5,840 (first 1,000 viewable)
+String:
+("human-in-the-loop" OR "human feedback" OR "human-AI collaboration" OR "human oversight" OR "human review") AND ("generative AI" OR "large language model" OR LLM OR "AI agent" OR ChatGPT) AND ("changing requirements" OR "requirements change" OR "requirements volatility" OR "evolving requirements" OR "requirements engineering" OR "change impact analysis") AND (Agile OR Scrum OR "agile software development")  (field codes not recorded)
+
+------------------------------------------------------------
+
+Library: arXiv
+Date searched: 20 to 30 Oct 2026
+Results: 406
+String:
+("human-in-the-loop" OR "human feedback" OR "human-AI collaboration" OR "human oversight" OR "human review") AND ("generative AI" OR "large language model" OR LLM OR "AI agent" OR ChatGPT) AND ("changing requirements" OR "requirements change" OR "requirements volatility" OR "evolving requirements" OR "requirements engineering" OR "change impact analysis") AND (Agile OR Scrum OR "agile software development")  (field codes not recorded)
+
+------------------------------------------------------------
+
+Library: Scopus
+Date searched: Not searched
+Results: 0
+String:
+Not used: no access
+
+------------------------------------------------------------
+

@@ -1,0 +1,6 @@
+﻿ID,Inclusion criterion,ID,Exclusion criterion
+I1,"Paper (journal, conference, book chapter or preprint) on generative AI or LLMs in agile software development or requirements engineering and management.",E1,Not written in English.
+I2,Published 2020 to 2026.,E2,Published before 2020.
+I3,"Addresses human involvement (human-in-the-loop, oversight, human-AI collaboration, governance) or changing, volatile or prioritised requirements and backlog.",E3,Duplicate or extended version of a paper already included.
+I4,"Presents a framework, method, tool, empirical study or review.",E4,"Opinion piece, editorial or abstract only, with no study."
+I5,Full text is available to read.,E5,"Human-in-the-loop or generative AI used outside software engineering (robotics, medicine, education, finance)."

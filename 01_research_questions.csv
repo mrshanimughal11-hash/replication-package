@@ -1,0 +1,4 @@
+﻿ID,Research question,Purpose: what the answer will show
+RQ1,Which generative AI / LLM techniques and human-in-the-loop mechanisms have been proposed or studied for handling changing requirements in agile development?,To show which techniques and forms of human oversight exist and how they differ.
+RQ2,"Which requirements and agile activities (elicitation, user stories, backlog prioritisation, change-impact analysis, validation) are supported, and which research types are used (framework, case study, experiment, review)?","To show which activities are well covered, which are thin, and what kind of evidence supports each."
+RQ3,"What benefits, risks and evaluation measures (accuracy, productivity, trust, governance) are reported for generative AI with human oversight?","To show what is gained, what goes wrong, and how results are measured."
