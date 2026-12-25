@@ -1,35 +1,126 @@
-# Replication Package
+# Research Methodology – Replication Package
 
-**Study:** Human-in-the-loop generative AI for managing changing requirements in agile software development: a systematic mapping study
-**Author:** M. Zeeshan Arif (Reg. no. 26015998-013)
-**Course:** MS Software Engineering, Advanced Research Methodologies
-**Searches run:** 20 to 30 October 2026
+## Study Title
 
-This package holds the material needed to repeat the study: the search strings, the selection criteria and numbers, the final set of papers, and the classification scheme.
+A Human-in-the-Loop Generative AI Framework for Managing
+Changing Requirements in Agile Software Development
 
-## Files
+## Author Details
 
-| File | Content |
-|---|---|
-| `01_research_questions.csv` | Research questions RQ1 to RQ3 and their purposes |
-| `02_search_log_and_strings.csv` | Library, date searched, exact string as run, number of results |
-| `02_search_strings.txt` | The same search strings as plain text, easy to copy |
-| `03_inclusion_exclusion_criteria.csv` | Inclusion criteria I1 to I5 and exclusion criteria E1 to E5 |
-| `04_selection_funnel.csv` | Number of papers left at each stage (83,440 found, 251 screened, 16 final) |
-| `05_classification_scheme.csv` | Facets, categories and how the scheme was built |
-| `06_threats_to_validity.csv` | Threats to validity and what was done |
-| `07_included_papers.csv` | The final set of 16 papers: how each was found, full reference, DOI or URL |
-| `08_agreement_and_snowballing.md` | Snowballing counts, kappa calculation, classification agreement, data extraction notes |
-| `09_extracted_data_per_paper.csv` | Extracted data for each of the 16 papers: problem, proposal, method, main result, theme |
-| `10_themes.csv` | The four themes and which papers belong to each |
+- Name: M. Zeeshan Arif
+- Registration No: 26015998-013
+- Programme: MS Software Engineering
+- Course: Advanced Research Methodologies
 
-## How to repeat the study
+## Updated Replication Package
 
-1. Run each string in `02_search_strings.txt` in its library (IEEE Xplore, ACM Digital Library, Google Scholar, arXiv). Apply the year filter 2020 to 2026 where the library allows it.
-2. Export the records you select, remove duplicates by exact title match, and screen with the criteria in `03_inclusion_exclusion_criteria.csv`.
-3. Apply one round of backward and forward snowballing to the start set (see `08_agreement_and_snowballing.md`).
-4. Classify each included paper with the scheme in `05_classification_scheme.csv`.
+Last updated: 25 December 2026
 
-## Known limits
+[Download the Updated Replication Package – 57 Studies](./Methodology_Replication_57.zip?raw=1)
 
-Search results change over time, so counts may differ if the searches are repeated later. The full list of the 251 exported records is not part of this version. Scopus was not searched (no access). Other limits are in `06_threats_to_validity.csv`.
+The ZIP file contains the updated research records,
+screening decisions, classification data and verification
+scripts.
+
+## Study Overview
+
+| Parameter | Value |
+|---|---:|
+| Publication period | 2020–2026 |
+| Digital libraries searched | 4 |
+| Total reported search results | 83,440 |
+| Original Zotero imports | 251 |
+| Original unique records | 244 |
+| Original seed papers | 14 |
+| Eligible seed papers | 11 |
+| Combined Zotero records | 675 |
+| Repeated title entries | 333 |
+| Unique records screened | 342 |
+| Initial exclusions | 274 |
+| Full texts sought | 68 |
+| Full texts unavailable | 2 |
+| Full texts assessed | 66 |
+| Full-text exclusions | 6 |
+| Background-only papers | 3 |
+| Final included studies | 57 |
+
+## Digital Libraries
+
+- IEEE Xplore
+- ACM Digital Library
+- Google Scholar
+- arXiv
+
+## Reviewer Agreement
+
+- Independently screened sample: 30 papers
+- Three-category observed agreement: 93.33%
+- Cohen's Kappa: 0.832
+- Agreement level: Almost perfect
+- Supplementary binary Kappa: 0.911
+
+## Snowballing and Additional Studies
+
+| Source | Papers |
+|---|---:|
+| Eligible original seeds | 11 |
+| Other original inclusions | 17 |
+| Documented backward snowballing | 1 |
+| Documented forward snowballing | 2 |
+| Additional studies with reconstructed citation links | 26 |
+| Total | 57 |
+
+## Classification Results
+
+| Primary Theme | Papers |
+|---|---:|
+| Intent | 20 |
+| Backlog | 16 |
+| Impact | 7 |
+| Oversight | 14 |
+| Total | 57 |
+
+## Package Contents
+
+- Research questions
+- Search strings and search logs
+- Inclusion and exclusion criteria
+- Screening decisions
+- Full-text eligibility assessments
+- Snowballing records
+- Reviewer agreement calculations
+- Classification of 57 studies
+- Classification codebook
+- Publication status records
+- Zotero RIS file
+- Reproducibility verification scripts
+
+## Reproduction Instructions
+
+1. Download Methodology_Replication_57.zip.
+2. Extract the ZIP file.
+3. Open START_HERE.txt.
+4. Review the screening and classification records.
+5. Run the following command using Python 3.
+
+    python Verify_57.py
+
+The verification script checks the consistency of the
+saved records, screening calculations and classification
+counts.
+
+## Limitations
+
+The complete original database search histories were
+unavailable. Some citation relationships were reconstructed
+from the saved evidence. Independent second-reviewer
+classification remains pending.
+
+## Version History
+
+- Version 1.0 – Preliminary dataset of 16 studies.
+- Version 2.0 – Updated dataset of 57 studies.
+
+The earlier individual files in this repository are
+retained for historical reference. The updated ZIP
+package is the authoritative dataset for Version 2.0.
